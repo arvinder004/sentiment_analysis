@@ -1,0 +1,22 @@
+
+# Python virtual environment
+senti-twit/
+
+# Datasets - These are often too large for Git.
+# It's better to document where to download them from.
+datasets/
+preprocessed_data.csv
+
+# Trained models - These can also be very large.
+# The notebook should be able to regenerate them.
+models/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS-specific files
+.DS_Store
